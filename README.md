@@ -7,16 +7,15 @@
 - 安装并登录 macOS 版 Gemini。此工作流通过桌面应用操作 Gemini。
 - 使用能调用 Computer Use 并访问 macOS 原生应用的 Codex 会话。
 - 确认你的 Gemini 账号可以使用 Deep Research。
+- 安装 Node.js，并确认终端可以运行 `npx`。
 
 ## 安装到 Codex
 
 ```bash
-mkdir -p ~/.agents/skills
-git clone https://github.com/lesliebiubiubiu/gemini-desktop-deep-research.git \
-  ~/.agents/skills/gemini-desktop-deep-research
+npx skills add lesliebiubiubiu/gemini-desktop-deep-research -g -a codex --copy
 ```
 
-如果你已经安装了同名 skill，可以把仓库里的 [SKILL.md](SKILL.md) 复制到现有 skill 目录。安装后在新的 Codex 对话中调用。
+此命令将 skill 安装到当前用户的 Codex。只想在一个项目中使用时，在项目目录运行同一命令并去掉 `-g`。安装后在新的 Codex 对话中调用。
 
 ## 使用示例
 
